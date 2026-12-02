@@ -1,6 +1,6 @@
 /* 本棚(Web版)のサービスワーカー。一度開けばネットが無くても開けるように、ファイルを全部しまっておく。 */
-const VERSION = "66de35141bd4"
-const ASSETS = ["./","./assets/main-8xgCDSLc.js","./assets/main-AXfmRGY2.css","./assets/post-BTok5Vg2.js","./assets/relay-pL_FVCxG.js","./help.html","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/icon.svg","./manifest.webmanifest"]
+const VERSION = "a0d932f85b16"
+const ASSETS = ["./","./assets/main-BvpaBo7Z.js","./assets/main-DsfOhVz8.css","./assets/pdf-DuhCgjNt.js","./assets/pdf.worker.min-2qudNil0.js","./assets/pdf.worker.min-CIqJB0yW.js","./assets/post-DdLPZBvv.js","./assets/relay-DIFic8MB.js","./help.html","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/icon.svg","./manifest.webmanifest"]
 const CACHE = 'hondana-app-' + VERSION
 const SHARE_DB = 'hondana-share'
 
